@@ -1,52 +1,52 @@
 {
   "version": 1,
   "repo": "tgraham1710/mge-social-command-center",
-  "lastUpdatedAt": "2026-12-24T06:54:03.999Z",
+  "lastUpdatedAt": "2026-12-24T19:22:30.355Z",
   "stories": {
-    "facebook:1953389282295965": {
+    "facebook:30599485136304834": {
       "platform": "facebook",
-      "storyId": "1953389282295965",
-      "postId": "1953389282295965",
+      "storyId": "30599485136304834",
+      "postId": "30599485136304834",
       "status": "published",
       "mediaType": "photo",
       "mediaUrl": null,
       "thumbnailUrl": null,
-      "permalink": "https://facebook.com/stories/101059228694585/UzpfSVNDOjE5NTMzODkyODU2MjkyOTg=/?view_single=1",
+      "permalink": "https://facebook.com/stories/101059228694585/UzpfSVNDOjMwNTk5NDg1MTU5NjM4MTY1/?view_single=1",
       "caption": "",
-      "postedAt": "2026-12-23T16:00:25.000Z",
+      "postedAt": "2026-12-24T16:00:27.000Z",
       "expiresAt": null,
-      "capturedAt": "2026-12-24T06:54:03.999Z",
+      "capturedAt": "2026-12-24T19:22:30.355Z",
       "metrics": {
         "pages_fb_story_replies": 0,
         "replies": 0,
         "pages_fb_story_shares": 0,
         "shares": 0,
-        "pages_fb_story_thread_lightweight_reactions": 1,
-        "reactions": 1,
-        "story_interaction": 1,
-        "total_interactions": 1,
-        "story_media_view": 38,
-        "views": 38,
-        "story_total_media_view_unique": 36,
-        "unique_views": 36
+        "pages_fb_story_thread_lightweight_reactions": 0,
+        "reactions": 0,
+        "story_interaction": 0,
+        "total_interactions": 0,
+        "story_media_view": 3,
+        "views": 3,
+        "story_total_media_view_unique": 3,
+        "unique_views": 3
       },
       "navigationBreakdown": null,
       "captureHistory": [
         {
-          "capturedAt": "2026-12-24T06:54:03.999Z",
+          "capturedAt": "2026-12-24T19:22:30.355Z",
           "metrics": {
             "pages_fb_story_replies": 0,
             "replies": 0,
             "pages_fb_story_shares": 0,
             "shares": 0,
-            "pages_fb_story_thread_lightweight_reactions": 1,
-            "reactions": 1,
-            "story_interaction": 1,
-            "total_interactions": 1,
-            "story_media_view": 38,
-            "views": 38,
-            "story_total_media_view_unique": 36,
-            "unique_views": 36
+            "pages_fb_story_thread_lightweight_reactions": 0,
+            "reactions": 0,
+            "story_interaction": 0,
+            "total_interactions": 0,
+            "story_media_view": 3,
+            "views": 3,
+            "story_total_media_view_unique": 3,
+            "unique_views": 3
           },
           "navigationBreakdown": null
         }
