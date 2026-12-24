@@ -1,6 +1,56 @@
 {
   "version": 1,
   "repo": "tgraham1710/mge-social-command-center",
-  "lastUpdatedAt": "2026-12-22T14:33:56.101Z",
-  "stories": {}
+  "lastUpdatedAt": "2026-12-24T06:54:03.999Z",
+  "stories": {
+    "facebook:1953389282295965": {
+      "platform": "facebook",
+      "storyId": "1953389282295965",
+      "postId": "1953389282295965",
+      "status": "published",
+      "mediaType": "photo",
+      "mediaUrl": null,
+      "thumbnailUrl": null,
+      "permalink": "https://facebook.com/stories/101059228694585/UzpfSVNDOjE5NTMzODkyODU2MjkyOTg=/?view_single=1",
+      "caption": "",
+      "postedAt": "2026-12-23T16:00:25.000Z",
+      "expiresAt": null,
+      "capturedAt": "2026-12-24T06:54:03.999Z",
+      "metrics": {
+        "pages_fb_story_replies": 0,
+        "replies": 0,
+        "pages_fb_story_shares": 0,
+        "shares": 0,
+        "pages_fb_story_thread_lightweight_reactions": 1,
+        "reactions": 1,
+        "story_interaction": 1,
+        "total_interactions": 1,
+        "story_media_view": 38,
+        "views": 38,
+        "story_total_media_view_unique": 36,
+        "unique_views": 36
+      },
+      "navigationBreakdown": null,
+      "captureHistory": [
+        {
+          "capturedAt": "2026-12-24T06:54:03.999Z",
+          "metrics": {
+            "pages_fb_story_replies": 0,
+            "replies": 0,
+            "pages_fb_story_shares": 0,
+            "shares": 0,
+            "pages_fb_story_thread_lightweight_reactions": 1,
+            "reactions": 1,
+            "story_interaction": 1,
+            "total_interactions": 1,
+            "story_media_view": 38,
+            "views": 38,
+            "story_total_media_view_unique": 36,
+            "unique_views": 36
+          },
+          "navigationBreakdown": null
+        }
+      ]
+    }
+  }
 }
